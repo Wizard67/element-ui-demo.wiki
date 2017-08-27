@@ -3,18 +3,27 @@
 ### 1. 目录结构  
 ```
   ...
-  |— src
-    |— assets
-    |— axios
-    |— components
-    |— containers
-    |— pages
-    |— router
-    |— store
-    |— ui
-    App.vue
-    main.js
-  |— static
+  ├── src
+  |   ├── assets
+  |   |   └── ...
+  |   ├── axios
+  |   |   └── ...
+  |   ├── components
+  |   |   └── ...
+  |   ├── containers
+  |   |   └── ...
+  |   ├── pages
+  |   |   └── ...
+  |   ├── router
+  |   |   └── ...
+  |   ├── store
+  |   |   └── ...
+  |   ├── ui
+  |   |   └── ...
+  |   ├── App.vue
+  |   └── main.js
+  ├── static
+  |   └── ...
   ...
 ```  
 * assets 中存放需要被 webpack 处理的资源  
